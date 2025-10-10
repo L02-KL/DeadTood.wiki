@@ -8,7 +8,6 @@ Our goal is simple: to make student life more **organized, less stressful, and s
 
 DeadTood offers a personalized task management experience, featuring essential features such as deadline tracking, course categorization, smart reminders, and AI-powered study suggestions.
 
----
 
 # 🌟 What You’ll Find Here
 
