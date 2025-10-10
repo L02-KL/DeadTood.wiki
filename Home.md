@@ -20,7 +20,7 @@ This Wiki contains all official project documentation, including:
 
 🧩 [Business Canvas](https://github.com/L02-KL/DeadTood/wiki/_new#) - Explore our business model and unique value proposition.
 
-🚀 [MVP Features](https://github.com/L02-KL/DeadTood/wiki/_new#) - Discover the core features of our first release.
+🚀 [MVP Features](https://github.com/L02-KL/DeadTood/wiki/MVP-Features) - Discover the core features of our first release.
 
 🔄 [User Flows](https://github.com/L02-KL/DeadTood/wiki/_new#) - Understand how users interact with key functions.
 
