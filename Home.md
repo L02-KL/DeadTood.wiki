@@ -24,7 +24,7 @@ This Wiki contains all official project documentation, including:
 
 🔄 [User Flows](https://github.com/L02-KL/DeadTood/wiki/_new#) - Understand how users interact with key functions.
 
-🗓️ [Project Plan](https://github.com/L02-KL/DeadTood/wiki/_new#) - View development tasks and milestones.
+🗓️ [Project Plan](https://github.com/orgs/L02-KL/projects/1) - View development tasks and milestones.
 
 ---
 
