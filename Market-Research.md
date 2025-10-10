@@ -1,4 +1,4 @@
-## Market Research
+# Market Research
 
 To position DeadTood effectively, we analyzed five popular productivity apps currently available on the market.
 
@@ -10,7 +10,7 @@ To position DeadTood effectively, we analyzed five popular productivity apps cur
 | **Trello** | KUses a board / Kanban style, which is very suitable for flexible management, drag-and-drop operations, and organizing tasks by stages. | <ul><li>The board-style (Kanban) interface is too complex for individual users.</li><li>It requires too many steps just to create or complete a small task.</li></ul> |
 | **ClickUp** | A powerful work and project management app that integrates numerous features (tasks, documents, reports, and more). | The interface and features may be complex for new users. |
 
-## 📄 Summary
+# 📄 Summary
 
 | Main feature | Todoist | TickTick | Microsoft To Do | Trello | ClickUp | DeadTood (Our App) |
 | ------------ | :-----: | :------: | :-------------: | :----: | :-----: | :----------------: |
@@ -25,7 +25,7 @@ To position DeadTood effectively, we analyzed five popular productivity apps cur
 | Easy to use for individuals / students | ⚠️<br>(Medium) | ⚠️<br>(Relatively) | ✅ | ❌<br>(Too complicated) | ❌ | ✅ |
 | Free or student-friendly pricing plans | ⚠️<br>(Limited) | ⚠️<br>(Limited) | ✅ | ✅ | ⚠️<br>(Premium) | ✅ |
 
-## Insights and Gaps
+# Insights and Gaps
 
 Through the summary table above, it can be seen that most existing applications, such as Todoist, TickTick, Trello, and ClickUp, are designed for general or team task management, and are not truly suitable for managing academic deadlines for students - especially those at the Ho HCMUT, where the workload and number of concurrent deadlines are high.
 
