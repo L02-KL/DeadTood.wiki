@@ -8,11 +8,11 @@ The purpose of the MVP is to validate whether students truly find value in an ap
 
 | # | Feature | Description | Impact | Effort | Justification |
 |---|----------|--------------|---------|---------|----------------|
-| 1 | Course Management | Add, edit, and delete courses with subject codes (e.g., CE2027, MA1011). | High | Medium | Core structure of the app; helps students organize their term logically by subject. |
-| 2 | Task & Deadline Tracking | Create tasks (assignments, quizzes, or projects) and link them to specific courses with due dates. | Very High | High | The most essential function - keeps students on top of their academic workload. |
-| 3 | Smart Reminders | Push or in-app notifications before deadlines; optional email reminders. | High | High | Directly prevents missed tasks - main factor improving user satisfaction. |
-| 4 | Dashboard Overview | Displays all upcoming tasks sorted by urgency (color-coded: red = urgent, yellow = soon, green = done). | High | Medium | Gives students a quick, visual summary of their study status each week. |
-| 5 | Basic Authentication (Google / Email) | Simple sign-in for identifying users and syncing data. | Medium | Medium | Supports data security and future integration with cloud databases. |
+| 1 | Task & Deadline Tracking | Create tasks (assignments, quizzes, or projects) and link them to specific courses with due dates. | Very High | High | The most essential function - keeps students on top of their academic workload. |
+| 2 | Dashboard Overview | Displays all upcoming tasks sorted by urgency (color-coded: red = urgent, yellow = soon, green = done). | High | Medium | Gives students a quick, visual summary of their study status each week. |
+| 3 | Basic Authentication (Google / Email) | Simple sign-in for identifying users and syncing data. | Medium | Medium | Supports data security and future integration with cloud databases. |
+| 4 | Smart Reminders | Push or in-app notifications before deadlines; optional email reminders. | High | High | Directly prevents missed tasks - main factor improving user satisfaction. |
+| 5 | Course Management | Add, edit, and delete courses with subject codes (e.g., CE2027, MA1011). | High | Medium | Core structure of the app; helps students organize their term logically by subject. |
 
 # Impact–Effort Matrix
 
