@@ -14,6 +14,28 @@ The purpose of the MVP is to validate whether students truly find value in an ap
 | 4 | Smart Reminders | Push or in-app notifications before deadlines; optional email reminders. | High | High | Directly prevents missed tasks - main factor improving user satisfaction. |
 | 5 | Course Management | Add, edit, and delete courses with subject codes (e.g., CE2027, MA1011). | High | Medium | Core structure of the app; helps students organize their term logically by subject. |
 
+## Prototype Overview
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/d5bd9d89-4edb-4723-b898-660a7d43ffb1" width="400px"/>
+  <p><em>Figure 1. Main interface for managing courses and tasks — the foundation of DeadTood’s productivity system.</em></p>
+</div>
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/19baff67-0093-4786-a800-29c4161aa116" width="400px"/>
+  <p><em>Figure 2. AI Study Planner — users can paste their syllabus, and the AI automatically breaks it into smaller study modules with time suggestions.</em></p>
+</div>
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/cb7abcdf-fb8d-467a-9345-db061fe228a6" width="400px"/>
+  <p><em>Figure 3. Pomodoro-style Focus Mode — helps students maintain concentration during study sessions with a visual timer and progress tracking.</em></p>
+</div>
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/4dc7795e-6c18-435d-a621-c04bad871493" width="400px"/>
+  <p><em>Figure 4. Dashboard for daily habits and task progress — provides an overview of personal productivity and consistency over time.</em></p>
+</div>
+
 # Impact–Effort Matrix
 
 | Priority Quadrant | Included Features | Explanation |
