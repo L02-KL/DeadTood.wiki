@@ -10,7 +10,7 @@
 
 DeadTood is a **mobile productivity app** created to help **university students manage their academic deadlines, assignments, and study schedules** with ease.  
 
-Unlike generic task managers, BKDeadline focuses on the **specific needs of students**, providing a dashboard that tracks coursework, organizes deadlines by subject, and suggests optimal study plans through AI.
+Unlike generic task managers, DeadTood focuses on the **specific needs of students**, providing a dashboard that tracks coursework, organizes deadlines by subject, and suggests optimal study plans through AI.
 
 **Goals:**
 - Simplify deadline management for students.  
