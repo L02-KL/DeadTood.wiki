@@ -17,7 +17,6 @@ The purpose of the MVP is to validate whether students truly find value in an ap
 | **3** | **Smart Reminders** | Push or in-app notifications before deadlines; optional email reminders. | ⭐⭐⭐⭐ | ⭐⭐⭐ | Directly prevents missed tasks — main factor improving user satisfaction. |
 | **4** | **Dashboard Overview** | Displays all upcoming tasks sorted by urgency (color-coded: red = urgent, yellow = soon, green = done). | ⭐⭐⭐⭐ | ⭐⭐ | Gives students a quick, visual summary of their study status each week. |
 | **5** | **Basic Authentication (Google / Email)** | Simple sign-in for identifying users and syncing data. | ⭐⭐⭐ | ⭐⭐ | Supports data security and future integration with cloud databases. |
-| **6** | **Local / Cloud Data Storage** | Save user data locally or in Firebase to prevent loss and enable synchronization. | ⭐⭐⭐ | ⭐⭐⭐ | Ensures persistence between sessions and builds trust with users. |
 
 ---
 
