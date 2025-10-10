@@ -30,5 +30,5 @@ To empower students to take control of their academic journey through **smart sc
 
 Together, we’re building a tool that turns academic pressure into productive progress.
 
-Welcome aboard - and thank you for being part of our journey! 🚀
+Welcome aboard - and thank you for being part of our journey! 
 
