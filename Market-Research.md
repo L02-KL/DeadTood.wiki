@@ -31,7 +31,7 @@ Through the summary table above, it can be seen that most existing applications,
 
 Our team’s application aims to address this exact pain point through specialized features.
 
-### Key highlights of the application
+**Key highlights of the application**
 
 - Designed for students, especially those at the HCMUT: Focuses on managing academic deadlines rather than office tasks or group projects.
 - Diverse and flexible reminders: Supports multiple formats: in-app notifications, emails, and synchronization with phone calendars - ensuring no deadlines are missed.
