@@ -20,7 +20,7 @@ This Wiki contains all official project documentation, including:
 
 🚀 [MVP Features](https://github.com/L02-KL/DeadTood/wiki/MVP-Features) - Discover the core features of our first release.
 
-🔄 [User Flows](https://github.com/L02-KL/DeadTood/wiki/_new#) - Understand how users interact with key functions.
+🔄 [User Flows](https://github.com/L02-KL/DeadTood/wiki/User-Flows) - Understand how users interact with key functions.
 
 🗓️ [Project Plan](https://github.com/orgs/L02-KL/projects/1) - View development tasks and milestones.
 
