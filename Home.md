@@ -16,7 +16,7 @@ This Wiki contains all official project documentation, including:
 
 📊 [Market Research](https://github.com/L02-KL/DeadTood/wiki/Market-Research) - See how our app compares to existing solutions.
 
-🧩 [Business Canvas](https://github.com/L02-KL/DeadTood/wiki/_new#) - Explore our business model and unique value proposition.
+🧩 [Business Canvas](https://github.com/L02-KL/DeadTood/wiki/Business-Canvas) - Explore our business model and unique value proposition.
 
 🚀 [MVP Features](https://github.com/L02-KL/DeadTood/wiki/MVP-Features) - Discover the core features of our first release.
 
