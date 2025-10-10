@@ -14,7 +14,7 @@ DeadTood offers a personalized task management experience, featuring essential f
 
 This Wiki contains all official project documentation, including:
 
-📘 [Project Overview](https://github.com/L02-KL/DeadTood/wiki/_new#) - Learn about our vision, purpose, and goals.
+📘 [Project Overview](https://github.com/L02-KL/DeadTood/wiki/Project-Overview) - Learn about our vision, purpose, and goals.
 
 📊 [Market Research](https://github.com/L02-KL/DeadTood/wiki/_new#) - See how our app compares to existing solutions.
 
