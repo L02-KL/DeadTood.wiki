@@ -1,12 +1,12 @@
-# 🧩 Project Name
+# Project Name
 
 **DeadTood**
 
-# 🗣️ Slogan
+# Slogan
 
 > Plan smart. Do better.
 
-# 🎯 Purpose and Goals
+# Purpose and Goals
 
 DeadTood is a **mobile productivity app** created to help **university students manage their academic deadlines, assignments, and study schedules** with ease.  
 
@@ -18,7 +18,7 @@ Unlike generic task managers, DeadTood focuses on the **specific needs of studen
 - Offer an overview dashboard of all academic commitments.  
 - Suggest study plans using intelligent scheduling. 
 
-# 👥 Target Users
+# Target Users
 
 - University students (especially HCMUT students).  
 - Individuals balancing multiple subjects, deadlines, and projects.  
