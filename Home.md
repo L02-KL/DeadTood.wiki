@@ -1,6 +1,6 @@
 # 👋 Welcome to the DeadTood wiki!
 
-> Plan smart. Do better.
+> **Plan smart. Do better.**
 
 Welcome to the official Wiki of DeadTood, a mobile application designed to help students - especially those at Ho Chi Minh City University of Technology (HCMUT) - efficiently manage their academic tasks, deadlines, and study plans.
 
