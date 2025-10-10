@@ -8,7 +8,6 @@ Our goal is simple: to make student life more **organized, less stressful, and s
 
 DeadTood offers a personalized task management experience, featuring essential features such as deadline tracking, course categorization, smart reminders, and AI-powered study suggestions.
 
-
 # 🌟 What You’ll Find Here
 
 This Wiki contains all official project documentation, including:
@@ -24,8 +23,6 @@ This Wiki contains all official project documentation, including:
 🔄 [User Flows](https://github.com/L02-KL/DeadTood/wiki/_new#) - Understand how users interact with key functions.
 
 🗓️ [Project Plan](https://github.com/orgs/L02-KL/projects/1) - View development tasks and milestones.
-
----
 
 # 💡 Our Mission
 
