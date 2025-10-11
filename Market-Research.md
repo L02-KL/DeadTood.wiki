@@ -18,7 +18,7 @@ Below are example screenshots of the UI from major productivity apps:
 |--------------|------------------|
 | **Todoist** | <img src="https://github.com/user-attachments/assets/4b007ce6-3b87-4c34-b5cd-33dfcc670c2c" width="400"> |
 | **TickTick** | <img src="https://github.com/user-attachments/assets/6d5de6fa-9965-4e3e-94b9-1ec7230d44f8" width="400"> |
-| **Microsoft To Do** | ![Microsoft To Do](images/microsoft_todo_ui.png) |
+| **Microsoft To Do** | <img src="https://github.com/user-attachments/assets/f0141434-f6bb-42af-95b3-32c341421a6d" width="400"> |
 | **Trello** | ![Trello](images/trello_ui.png) |
 | **ClickUp** | ![ClickUp](images/clickup_ui.png) |
 
