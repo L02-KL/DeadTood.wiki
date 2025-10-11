@@ -12,7 +12,7 @@ To position DeadTood effectively, we analyzed five popular productivity apps cur
 
 ## Interface Comparison
 
-Below are example screenshots of the UI from major productivity apps:
+The following are sample interface screenshots from leading productivity applications:
 
 | Application | Interface Example |
 |--------------|------------------|
