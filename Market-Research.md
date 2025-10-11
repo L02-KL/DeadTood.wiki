@@ -25,7 +25,9 @@ The following are sample interface screenshots from leading productivity applica
 
 # Summary
 
-After analyzing the key features and user experiences of these applications, we compared their strengths and limitations against DeadTood’s objectives. The table below summarizes the key functionalities of major productivity apps and how DeadTood differentiates itself:
+After analyzing the key features and user experiences of these applications, we compared their strengths and limitations against DeadTood’s objectives. 
+
+The table below summarizes the key functionalities of major productivity apps and how DeadTood differentiates itself:
 
 | Main feature | Todoist | TickTick | Microsoft To Do | Trello | ClickUp | DeadTood (Our App) |
 | ------------ | :-----: | :------: | :-------------: | :----: | :-----: | :----------------: |
