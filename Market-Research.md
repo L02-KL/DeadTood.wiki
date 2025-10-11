@@ -10,6 +10,19 @@ To position DeadTood effectively, we analyzed five popular productivity apps cur
 | **Trello** | KUses a board / Kanban style, which is very suitable for flexible management, drag-and-drop operations, and organizing tasks by stages. | <ul><li>The board-style (Kanban) interface is too complex for individual users.</li><li>It requires too many steps just to create or complete a small task.</li></ul> |
 | **ClickUp** | A powerful work and project management app that integrates numerous features (tasks, documents, reports, and more). | The interface and features may be complex for new users. |
 
+## Interface Comparison
+
+Below are example screenshots of the UI from major productivity apps:
+
+| Application | Interface Example |
+|--------------|------------------|
+| **Todoist** | ![Todoist](images/todoist_ui.png) |
+| **TickTick** | ![TickTick](images/ticktick_ui.png) |
+| **Microsoft To Do** | ![Microsoft To Do](images/microsoft_todo_ui.png) |
+| **Trello** | ![Trello](images/trello_ui.png) |
+| **ClickUp** | ![ClickUp](images/clickup_ui.png) |
+
+
 # Summary
 
 | Main feature | Todoist | TickTick | Microsoft To Do | Trello | ClickUp | DeadTood (Our App) |
