@@ -1,5 +1,3 @@
-# 07. Form nhập liệu
-
 ## 1. Mục tiêu
 
 Phần này hướng dẫn:
