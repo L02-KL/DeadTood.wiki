@@ -1,5 +1,3 @@
-# 06. Tạo màn hình mới
-
 ## 1. Mục tiêu
 
 Phần này hướng dẫn:
