@@ -155,7 +155,3 @@ features/
 - Component: PascalCase (`HomeScreen.tsx`)
 - Hooks: camelCase + prefix (`useAuth.ts`)
 - File: kebab-case (`auth-header.tsx`)
-
---- 
-
-[![Xem video](https://img.icons8.com/clouds/512/video-play.png)](https://drive.google.com/file/d/ID_VIDEO/view?usp=sharing)
