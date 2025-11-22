@@ -1,5 +1,3 @@
-# Hướng dẫn dự án (Expo + Router)
-
 Dự án được xây dựng bằng Expo và sử dụng Expo Router để quản lý điều hướng bằng cơ chế file-based routing. Mọi file trong thư mục `app/` tương ứng một route của ứng dụng — tương tự Next.js.
 
 Dự án sử dụng TypeScript và chia module theo tính chất:
