@@ -41,45 +41,22 @@ Cây thư mục chính:
 └── eslint.config.js
 ```
 
-## 2. Giải thích từng phần
+| Thư mục / File         | Vai trò |
+|------------------------|---------|
+| `app/`                 | Trung tâm của toàn bộ routing. Chứa các screen và nested routes theo Expo Router. |
+| `_layout.tsx`          | Layout gốc của toàn app: khai báo Provider, header, tab bar, global wrapper. |
+| `modal.tsx`            | Một route modal tái sử dụng. Được render dưới dạng *modal screen*. |
+| `(tabs)/`              | Group route dạng tab. Mỗi file bên trong là 1 tab screen (`index.tsx`, `explore.tsx`...). |
+| `components/`          | Các UI component được tái sử dụng trong nhiều màn hình. |
+| `components/ui/`       | Các primitive UI: icon, badge, button nhỏ… (phần được dùng lặp lại nhiều nhất). |
+| `constants/theme.ts`   | Giá trị theme chung: màu sắc, spacing, font size, shadow, radius… |
+| `hooks/`               | Custom hooks: logic tách khỏi UI (auth hook, theme hook, fetch hook…). |
+| `scripts/`             | Script phục vụ dev (`reset-project.js`, generate asset…). |
+| `app.json`             | Cấu hình Expo: name, slug, icon, splash, permissions, plugin. |
+| `tsconfig.json`        | Cấu hình TypeScript: path alias, strict mode, module resolution. |
+| `eslint.config.js`     | Quy định lint: rule, plugin, formatting convention. |
 
-### `app/`
-Trung tâm của toàn bộ routing. Các màn hình (screen) nằm tại đây.
-
-### `_layout.tsx`
-Layout gốc bao ngoài toàn app. Quy định header, tab bar, provider…
-
-### `modal.tsx`
-Modal tái sử dụng, được khai báo như một route độc lập.
-
-### `(tabs)/`
-Group route dạng tab. Mỗi file trong đây là một tab screen.
-
-### `components/`
-Chứa các UI component dùng chung.
-
-### `components/ui/`
-Các primitive UI nhỏ (icon, button đơn giản, badge…)
-
-### `constants/theme.ts`
-Giá trị theme chung như màu sắc, spacing, font size…
-
-### `hooks/`
-Các custom hook dùng chung trong dự án.
-
-### `scripts/`
-Script phục vụ dev, như reset project.
-
-### `app.json`
-Cấu hình của Expo cho build & runtime.
-
-### `tsconfig.json`
-Cấu hình TypeScript.
-
-### `eslint.config.js`
-Quy định linting toàn dự án.
-
-## 3. Cài đặt & chạy dự án
+## 2. Cài đặt & chạy dự án
 
 ```bash
 npm install
@@ -104,14 +81,14 @@ Reset project:
 npm run reset-project
 ```
 
-## 4. Quy ước code (best practices)
+## 3. Quy ước code (best practices)
 
-### 4.1 Tách UI và logic
+### 3.1 Tách UI và logic
 
 - UI để trong `components/`
 - Logic để trong `hooks/` hoặc service riêng
 
-### 4.2 File API — tạo axios instance
+### 3.2 File API — tạo axios instance
 
 Thư mục API nên như sau:
 
@@ -134,7 +111,7 @@ export const client = axios.create({
 });
 ```
 
-### 4.3 Folder theo feature (khuyến nghị)
+### 3.3 Folder theo feature (khuyến nghị)
 
 ```
 features/
@@ -150,8 +127,10 @@ features/
     └── screens/
 ```
 
-### 4.4 Naming rule
+### 3.4 Naming rule
 
 - Component: PascalCase (`HomeScreen.tsx`)
 - Hooks: camelCase + prefix (`useAuth.ts`)
 - File: kebab-case (`auth-header.tsx`)
+
+## 4. Video demo hướng dẫn 
