@@ -1,5 +1,3 @@
-## Mục lục
-
 1. [Giới thiệu](#giới-thiệu)
 2. [Cấu trúc dự án](#cấu-trúc-dự-án)
 3. [Chạy dự án](#chạy-dự-án)
