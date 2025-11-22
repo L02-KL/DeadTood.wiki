@@ -1,5 +1,3 @@
-# 05. Thêm API mới
-
 ## 1. Mục tiêu
 
 Phần này hướng dẫn cách:
